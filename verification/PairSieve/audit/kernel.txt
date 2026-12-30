@@ -1,0 +1,47 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS PairSieve/Polynomial
+PASS PairSieve/Pairs
+PASS PairSieve/Budgets
+PASS PairSieve/Bound
+PASS PairSieve/Weighted
+PASS PairSieve/Dominance
+PASS PairSieve/Worked
+PASS PairSieve/Optimal
+PASS PairSieve
+'PairSieve.falling_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.table' does not depend on any axioms
+'PairSieve.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.subtract_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.competitors_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.smooth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.distinct_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.limits_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.basic_rows' does not depend on any axioms
+'PairSieve.signs' depends on axioms: [propext, Quot.sound]
+'PairSieve.capped_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.capped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.divisor_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.trial_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.convex_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.cap_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.variable_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.weighted_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.example_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.sample_divisors' depends on axioms: [propext, Quot.sound]
+'PairSieve.compute_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.sample_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.sample_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.sample_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.alternative_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.valid_choice' depends on axioms: [propext, Quot.sound]
+'PairSieve.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairSieve.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS all 36 local theorem declarations have only standard dependencies.

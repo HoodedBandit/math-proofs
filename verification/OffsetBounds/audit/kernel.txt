@@ -1,0 +1,74 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS OffsetBounds/Paths
+PASS OffsetBounds/Incidence
+PASS OffsetBounds/Energy
+PASS OffsetBounds/Offsets
+PASS OffsetBounds/Local
+PASS OffsetBounds/Family
+PASS OffsetBounds/Gram
+PASS OffsetBounds/Transfer
+PASS OffsetBounds/Classes
+PASS OffsetBounds/Example
+PASS OffsetBounds/Projected
+PASS OffsetBounds/Stacks
+PASS OffsetBounds
+'OffsetBounds.incidence' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.path_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.path_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.signed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.incidence_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.total_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.common_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.total_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.discrete_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.path_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.local_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.plane_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.local_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.split_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.pack_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.smaller' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.positive_diffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.canonical_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.line_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.coprime_meeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.equality_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.projected_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.restricted_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.projected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.restricted_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.restricted_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.restricted_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.projected_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.small_points' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.small_lines' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.stack_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.stack_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.stack_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.shift_gap' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.bounded_gap' depends on axioms: [propext, Quot.sound]
+'OffsetBounds.bounded_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.stack_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.allowed_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.width_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.mass_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.restricted_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.cost_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.cost_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.stack_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OffsetBounds.translated_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS all 59 local theorem declarations have only standard dependencies.

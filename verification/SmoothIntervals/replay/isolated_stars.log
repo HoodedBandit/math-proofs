@@ -1,0 +1,21 @@
+eighth-power margins in ticks 19/2 4
+leading powers per million -198448 -8 -99224 -1905992
+slopes versus the frequency exponent 12 9 6 2
+quadratic minima 230
+in units of 1e-9
+clipping saving lower 33935
+p upper 168886442
+q2 upper 167723720
+q3 upper 55251283
+J1 upper 135824815
+J2 upper 18069822
+first upper 13651450
+pairs upper 7889298
+main lower 21158410
+triple discounts lower [73651, 116370, 20396, 82968]
+surplus without triples -382336
+surplus with triples lower -88949
+penalties 43/396 17/156 794/2649 122/409 2/7 1/4 3/13 1/7 1/30 1/11 1/12 2/33 1/35 1/29 2/45 7/174 1/54 0 0 0 0 0 0
+star lower by g bands (units 1e-9) [47715, 16983, 5408, 2791, 2762, 2941, 3146, 3836, 973, 2079, 936, 621, 456, 426, 393, 282, 278, 201, 222, 349, 76, 61, 54]
+isolated-star discount lower 93001
+surplus with stars lower 4052

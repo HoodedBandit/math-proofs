@@ -1,0 +1,12 @@
+% Distinct-Prime-Representatives.tex | TheHoodedBandit | 27 December 2026
+% Selected source lines used for arithmetic and transcription checks.
+% These excerpts are not a standalone LaTeX document.
+
+% Starting at line 97
+Put $w_*=3.68812$, treating all terminating decimals as exact.
+% Starting at line 708
+Let $j'\ge1$ be fixed and assume $1\le q<P$. Write $W_i(\chi)$ for sums of
+% Starting at line 1212
+First use $(j,\ell)=(1,0),(1,4),(4,0),(4,4)$. Take equal length exponents $C_1/(2j)$, each at least $b_*/4>K>.52$. For $\ell=4$ distribute the long factors equally, feasible since $4K<b_*$. We need only justify this case when $F>kx$, since otherwise the zero-long-factor case at the same $j$ is stronger. Then $s_0(Y_l-x)\ge2(F-s_0x)\ge2(F-kx)>0$. Each pair of length exponent $L_i$ and $\ell_i$ long factors therefore has
+% Starting at line 1645
+Run the script \texttt{adjacent\_endpoint\_check.py} for the exact comparisons. For each bound it adds nonnegative rational multiples of inequalities already proved, cancels unrestricted variables, and verifies a negative constant with nonpositive coefficients on the remaining nonnegative variables. The option \texttt{--show} displays the multipliers. The smallest certified final difference is $436119/1330450000>0.00032779$. This calculation checks exponent arithmetic given the analytic estimates. It supplies no effective threshold for $X$.

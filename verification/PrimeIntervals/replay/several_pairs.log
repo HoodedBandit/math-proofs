@@ -1,0 +1,30 @@
+Diameter exponent 921587/250000 base parameters and lengths checked
+Original
+Gap for tau < .52 x                    >= 0.06832131
+Gap for tau < .30 x                    >= 0.00251985
+Gap for v > .15                        >= 0.01742219
+Gap for x > .28                        >= 0.00389826
+Gap for x < .43                        >= 0.01253291
+Gap for g < .04                        >= 0.00969409
+Gap for u-z > .19                      >= 0.01071704
+Weighted
+Gap for tau < .52 x                    >= 0.06832131
+Gap for tau < .30 x                    >= 0.00251985
+Gap for v > .15                        >= 0.00671269
+Gap for x > .28                        >= 0.00389826
+Gap for x < .43                        >= 0.00915267
+Gap for restoring paths                >= 0.04287364
+Gap for 2e+z < u                       >= 0.18566270
+Gap for point diagonal                 >= 0.60287364
+Gap for equal prime and character      >= 0.24033064
+Gap for equal prime only               >= 0.34804654
+Gap for full list diagonal             >= 0.00003029
+.28 <= x <= .36
+Gap for gain(1) > 0                    >= 0.03978542
+Gap for conditional gain(4) > 0        >= 0.06906194
+Gap for cost(4) < G                    >= 0.01847189
+.36 <= x <= .43
+Gap for gain(1) > 0                    >= 0.05371744
+Gap for conditional gain(4) > 0        >= 0.18717574
+Gap for cost(4) < G                    >= 0.01353392
+All linear comparisons are strict by exact rational arithmetic.

@@ -1,0 +1,376 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS PrimeIntervals/Hall
+PASS PrimeIntervals/Geometry
+PASS PrimeIntervals/Two
+PASS PrimeIntervals/Weights
+PASS PrimeIntervals/Incidence
+PASS PrimeIntervals/Energy
+PASS PrimeIntervals/Offsets
+PASS PrimeIntervals/Endpoint
+PASS PrimeIntervals/Chain
+PASS PrimeIntervals
+'Grimm.matches_of_Hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.defect_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.shared_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.incidence' depends on axioms: [propext, Quot.sound]
+'Grimm.Geometry.path_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.path_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.plane_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.adjacent_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.adjacent_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Powers.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Powers.heavy_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Powers.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Powers.two_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Weights.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Weights.deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Weights.weighted_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.signed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.incidence_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.paths_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.cs_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.rich_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.total_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.weighted_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.load_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.solve_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.line_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.common_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.total_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Geometry.offset_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.first_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.compare_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.compare_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.compare_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.band_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.primitive_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.contradictory_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.pair_of_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Endpoint.conditional_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grimm.Endpoint.conditional_matching (h : Grimm.Endpoint.Extraction) : Grimm.Endpoint.Target
+def Grimm.Endpoint.Target : Prop :=
+∃ X₀, ∀ X ≥ X₀, ∀ (s : Finset ℕ), Grimm.Endpoint.InBlock X s → Grimm.Matches s
+def Grimm.Endpoint.Extraction : Prop :=
+(∀ (X₀ : ℝ),
+    ∃ X ≥ X₀,
+      ∃ s,
+        Grimm.Endpoint.InBlock X s ∧
+          Grimm.MinimalDefect s ∧
+            (Grimm.support s).card + 1 = s.card ∧
+              Grimm.Endpoint.GoodPair X s ∧ ∀ q ∈ Grimm.support s, q ≤ ⌊Real.log X ^ 3.68812⌋₊) →
+  ∃ p,
+    Grimm.Endpoint.Estimates p ∧
+      (2 * p.lam - p.a₀ - 4 * p.z + 0.22 < 3 * 95e-3 →
+        2 * 95e-3 <
+            2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.z →
+          ∃ q, Grimm.Endpoint.Estimates q ∧ ∃ t m, Grimm.Endpoint.MomentBounds q t m)
+def Grimm.Endpoint.GoodPair : ℝ → Finset ℕ → Prop :=
+fun X s =>
+  ∃ x ∈ s,
+    ∃ y ∈ s,
+      x ≠ y ∧
+        (Grimm.Powers.heavy ⌊Real.log X ^ 3.68812⌋₊ x).card + (Grimm.Powers.heavy ⌊Real.log X ^ 3.68812⌋₊ y).card ≤ 2 ∧
+          s.card * (x.primeFactors.card + y.primeFactors.card) < 6 * ∑ i ∈ s, i.primeFactors.card
+structure Grimm.Endpoint.Estimates (p : Grimm.Endpoint.Parameters) : Prop
+number of parameters: 1
+fields:
+  Grimm.Endpoint.Estimates.hd : 0 ≤ p.d
+  Grimm.Endpoint.Estimates.hl : 0 ≤ p.lam
+  Grimm.Endpoint.Estimates.ha : 0 ≤ p.a₀
+  Grimm.Endpoint.Estimates.hz : 0 ≤ p.z
+  Grimm.Endpoint.Estimates.hq : 0 ≤ p.q
+  Grimm.Endpoint.Estimates.he : 0 ≤ p.e
+  Grimm.Endpoint.Estimates.hg : 0 ≤ 2 * p.lam - p.a₀ - 4 * p.z
+  Grimm.Endpoint.Estimates.hx : 0 ≤ p.x
+  Grimm.Endpoint.Estimates.hx' : p.x ≤ 1
+  Grimm.Endpoint.Estimates.ht : 0 ≤
+      p.t +
+        (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+              3 -
+            p.q) /
+          2
+  Grimm.Endpoint.Estimates.ht' : p.t +
+        (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+              3 -
+            p.q) /
+          2 ≤
+      2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+            (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+          3 -
+        p.q
+  Grimm.Endpoint.Estimates.low : 13 / 6 + 3.68812 / 12 - 12 / 5 * p.e -
+                (5 * 3.68812 / 2 - 9 -
+                  (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                      (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                    3)) +
+              26 / 21 * p.d +
+            4 / 3 * p.lam +
+          4 / 7 * p.a₀ +
+        16 / 21 * p.z ≤
+      p.m
+  Grimm.Endpoint.Estimates.unfilled : 0.52 * p.x ≤
+        p.t +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q) /
+            2 →
+      p.m ≤
+        2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) + 8 * p.t -
+            16 *
+              (4 - (3.68812 - p.d) + p.a₀ + 2 * p.z -
+                    (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                          (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                        3 -
+                      p.q) +
+                  p.e +
+                (p.t +
+                  (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                          (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                        3 -
+                      p.q) /
+                    2)) +
+          8 * (3 * 3.68812 / 2 - 5) * p.x
+  Grimm.Endpoint.Estimates.four : p.t +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q) /
+            2 <
+        0.52 * p.x →
+      Grimm.Endpoint.raw p 1 0 ∧ Grimm.Endpoint.raw p 1 4 ∧ Grimm.Endpoint.raw p 4 0 ∧ Grimm.Endpoint.raw p 4 4
+  Grimm.Endpoint.Estimates.five : p.t +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q) /
+            2 <
+        0.317 * p.x →
+      0.15 <
+          2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+              3 -
+            p.q →
+        Grimm.Endpoint.raw p 5 0 ∧ Grimm.Endpoint.raw p 5 3
+constructor:
+  Grimm.Endpoint.Estimates.mk {p : Grimm.Endpoint.Parameters} (hd : 0 ≤ p.d) (hl : 0 ≤ p.lam) (ha : 0 ≤ p.a₀)
+    (hz : 0 ≤ p.z) (hq : 0 ≤ p.q) (he : 0 ≤ p.e) (hg : 0 ≤ 2 * p.lam - p.a₀ - 4 * p.z) (hx : 0 ≤ p.x) (hx' : p.x ≤ 1)
+    (ht :
+      0 ≤
+        p.t +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q) /
+            2)
+    (ht' :
+      p.t +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q) /
+            2 ≤
+        2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+              (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+            3 -
+          p.q)
+    (low :
+      13 / 6 + 3.68812 / 12 - 12 / 5 * p.e -
+                  (5 * 3.68812 / 2 - 9 -
+                    (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                        (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                      3)) +
+                26 / 21 * p.d +
+              4 / 3 * p.lam +
+            4 / 7 * p.a₀ +
+          16 / 21 * p.z ≤
+        p.m)
+    (unfilled :
+      0.52 * p.x ≤
+          p.t +
+            (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                    (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                  3 -
+                p.q) /
+              2 →
+        p.m ≤
+          2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) + 8 * p.t -
+              16 *
+                (4 - (3.68812 - p.d) + p.a₀ + 2 * p.z -
+                      (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                            (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                          3 -
+                        p.q) +
+                    p.e +
+                  (p.t +
+                    (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                            (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                          3 -
+                        p.q) /
+                      2)) +
+            8 * (3 * 3.68812 / 2 - 5) * p.x)
+    (four :
+      p.t +
+            (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                    (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                  3 -
+                p.q) /
+              2 <
+          0.52 * p.x →
+        Grimm.Endpoint.raw p 1 0 ∧ Grimm.Endpoint.raw p 1 4 ∧ Grimm.Endpoint.raw p 4 0 ∧ Grimm.Endpoint.raw p 4 4)
+    (five :
+      p.t +
+            (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                    (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                  3 -
+                p.q) /
+              2 <
+          0.317 * p.x →
+        0.15 <
+            2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                3 -
+              p.q →
+          Grimm.Endpoint.raw p 5 0 ∧ Grimm.Endpoint.raw p 5 3) :
+    Grimm.Endpoint.Estimates p
+structure Grimm.Endpoint.MomentBounds (p : Grimm.Endpoint.Parameters) (ν : ℝ) (m : Grimm.Endpoint.Moment) : Prop
+number of parameters: 3
+fields:
+  Grimm.Endpoint.MomentBounds.geometric : m.overlap ≤
+      2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) + (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z)) / 2
+  Grimm.Endpoint.MomentBounds.transfer : 2 *
+        (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                    (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                  3 +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) +
+              4 +
+            2 * p.z -
+          2 * p.e) ≤
+      m.overlap +
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+              (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+            3) +
+        m.gram
+  Grimm.Endpoint.MomentBounds.pieces : m.gram ≤
+      max
+        (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z) + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e) +
+            2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀)) -
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+              (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+            3))
+        (max
+          (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z) + 2 * (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e) +
+              (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀)) +
+            3 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) / 8)
+          ((m.first + m.second) / 2))
+  Grimm.Endpoint.MomentBounds.divisors : 0 ≤ m.y
+  Grimm.Endpoint.MomentBounds.short : m.s ≤ 0.255
+  Grimm.Endpoint.MomentBounds.lengths : m.s + m.t + m.z =
+      3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - m.y
+  Grimm.Endpoint.MomentBounds.full : m.first ≤
+      2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) + m.s + 2 * m.t +
+            2 * m.z +
+          m.y +
+        m.R
+  Grimm.Endpoint.MomentBounds.offdiag : m.second ≤
+      2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) -
+            (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam) - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) - 2) +
+          m.s +
+        max 0
+            (max (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀))
+                    (18 * m.s -
+                        (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                            (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                          3) +
+                      m.y) -
+                  9 *
+                    (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                          (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                        3 -
+                      m.y) -
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) +
+              (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam) - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) - 2)) /
+          18
+  Grimm.Endpoint.MomentBounds.primitive : Grimm.Endpoint.PrimitiveLoss p ν m.R
+constructor:
+  Grimm.Endpoint.MomentBounds.mk {p : Grimm.Endpoint.Parameters} {ν : ℝ} {m : Grimm.Endpoint.Moment}
+    (geometric :
+      m.overlap ≤ 2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) + (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z)) / 2)
+    (transfer :
+      2 *
+          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                      (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                    3 +
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) +
+                4 +
+              2 * p.z -
+            2 * p.e) ≤
+        m.overlap +
+            (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+              3) +
+          m.gram)
+    (pieces :
+      m.gram ≤
+        max
+          (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z) + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e) +
+              2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀)) -
+            (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+              3))
+          (max
+            (4 - 3.68812 / 2 + p.d / 2 + p.lam + (1 + p.z) + 2 * (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e) +
+                (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀)) +
+              3 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) / 8)
+            ((m.first + m.second) / 2)))
+    (divisors : 0 ≤ m.y) (short : m.s ≤ 0.255)
+    (lengths : m.s + m.t + m.z = 3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - m.y)
+    (full :
+      m.first ≤
+        2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) + m.s +
+                2 * m.t +
+              2 * m.z +
+            m.y +
+          m.R)
+    (offdiag :
+      m.second ≤
+        2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) -
+              (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam) - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) - 2) +
+            m.s +
+          max 0
+              (max (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀))
+                      (18 * m.s -
+                          (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                              (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                            3) +
+                        m.y) -
+                    9 *
+                      (2 * (3.68812 - p.d - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.a₀) - (1 + p.z)) +
+                            (4 - 3.68812 / 2 + p.d / 2 + p.lam) -
+                          3 -
+                        m.y) -
+                  (4 - 3.68812 / 2 + p.d / 2 + p.lam + (p.m - (4 - 3.68812 / 2 + p.d / 2 + p.lam) + 2 * p.e)) +
+                (2 * (4 - 3.68812 / 2 + p.d / 2 + p.lam) - (4 - 3.68812 / 2 + p.d / 2 + p.lam + p.z) - 2)) /
+            18)
+    (primitive : Grimm.Endpoint.PrimitiveLoss p ν m.R) : Grimm.Endpoint.MomentBounds p ν m
+PASS all 52 local theorem declarations have only standard dependencies.
+The main deductions are conditional. Read their hypotheses.

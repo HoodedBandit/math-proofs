@@ -1,0 +1,89 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS SmoothIntervals/Hall
+PASS SmoothIntervals/Stars
+PASS SmoothIntervals/Choices
+PASS SmoothIntervals/Margins
+PASS SmoothIntervals/Density
+PASS SmoothIntervals/Smooth
+PASS SmoothIntervals/Consequences
+PASS SmoothIntervals
+'Grimm.matches_of_Hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.defect_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.shared_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.falling_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.table' does not depend on any axioms
+'Grimm.Stars.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.subtract_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.competitors_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Stars.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.two_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Margins.free_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.small_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.shortage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.no_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.diameter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.density_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.compare_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.conditional_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.conditional_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.prefix_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.prime_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grimm.Smooth.conditional_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grimm.Smooth.conditional_density {q : Grimm.Smooth.Costs} {C : ℝ} (hq : Grimm.Smooth.Enclosed q) (hc : 0 < C)
+  (h : Grimm.Smooth.Distribution q C) : Grimm.Smooth.Density
+Grimm.Smooth.conditional_upper_bound {q : Grimm.Smooth.Costs} {C : ℝ} (hq : Grimm.Smooth.Enclosed q) (hc : 0 < C)
+  (h : Grimm.Smooth.Distribution q C) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ¬Grimm.Matches (Finset.Ioc n (n + ⌊Grimm.Smooth.H ↑n⌋₊))
+def Grimm.Smooth.Density : Prop :=
+∃ c, 0 < c ∧ ∀ᶠ (x : ℝ) in Filter.atTop, ∃ s, Grimm.Smooth.Witness x s ∧ c * Grimm.Smooth.H x ≤ ↑s.card
+def Grimm.Smooth.Distribution : Grimm.Smooth.Costs → ℝ → Prop :=
+fun q C => ∀ᶠ (x : ℝ) in Filter.atTop, ∃ s D, Grimm.Smooth.CountBounds x q C s D
+def Grimm.Smooth.Enclosed : Grimm.Smooth.Costs → Prop :=
+fun q =>
+  21158410 ≤ q.gain ∧
+    q.first ≤ 13651450 ∧
+      q.pairs ≤ 7889298 ∧ 73651 ≤ q.aaa ∧ 116370 ≤ q.aab ∧ 20396 ≤ q.abb ∧ 82968 ≤ q.cross ∧ 93001 ≤ q.stars
+Grimm.Smooth.conditional_gap {q : Grimm.Smooth.Costs} {C : ℝ} (hq : Grimm.Smooth.Enclosed q) (hc : 0 < C)
+  (h : Grimm.Smooth.Distribution q C) (hg : Grimm.Smooth.GrimmConjecture) :
+  ∀ᶠ (p : ℕ) in Filter.atTop,
+    Nat.Prime p →
+      ∀ (r : ℕ), Nat.Prime r → p < r → (∀ (m : ℕ), p < m → m < r → ¬Nat.Prime m) → r - p ≤ ⌊Grimm.Smooth.H ↑p⌋₊
+structure Grimm.Smooth.CountBounds (x : ℝ) (q : Grimm.Smooth.Costs) (C : ℝ) (s : Finset ℕ)
+  (D : Grimm.Smooth.CountingData) : Prop
+number of parameters: 5
+fields:
+  Grimm.Smooth.CountBounds.witness : Grimm.Smooth.Witness x s
+  Grimm.Smooth.CountBounds.weight : 0 ≤ D.weight
+  Grimm.Smooth.CountBounds.good : ∀ j ∈ D.nonsmooth, Grimm.Smooth.Admissible (D.recAt j)
+  Grimm.Smooth.CountBounds.main : (q.gain - 800) * Grimm.Smooth.H x ≤ D.full
+  Grimm.Smooth.CountBounds.classify : D.full ≤
+      D.weight * ∑ j ∈ D.nonsmooth, ↑(Grimm.Smooth.charge (D.recAt j)) + C * ↑s.card / 2
+  Grimm.Smooth.CountBounds.extend : D.weight * ∑ j ∈ D.nonsmooth, Grimm.Smooth.upper (D.recAt j) ≤
+      D.first + D.pairs - D.triples - D.isolated + C * ↑s.card / 2
+  Grimm.Smooth.CountBounds.first : D.first ≤ (q.first + 800) * Grimm.Smooth.H x
+  Grimm.Smooth.CountBounds.pairs : D.pairs ≤ (q.pairs + 800) * Grimm.Smooth.H x
+  Grimm.Smooth.CountBounds.triples : (q.aaa + q.aab + q.abb + q.cross - 800) * Grimm.Smooth.H x ≤ D.triples
+  Grimm.Smooth.CountBounds.isolated : (q.stars - 800) * Grimm.Smooth.H x ≤ D.isolated
+constructor:
+  Grimm.Smooth.CountBounds.mk {x : ℝ} {q : Grimm.Smooth.Costs} {C : ℝ} {s : Finset ℕ} {D : Grimm.Smooth.CountingData}
+    (witness : Grimm.Smooth.Witness x s) (weight : 0 ≤ D.weight)
+    (good : ∀ j ∈ D.nonsmooth, Grimm.Smooth.Admissible (D.recAt j)) (main : (q.gain - 800) * Grimm.Smooth.H x ≤ D.full)
+    (classify : D.full ≤ D.weight * ∑ j ∈ D.nonsmooth, ↑(Grimm.Smooth.charge (D.recAt j)) + C * ↑s.card / 2)
+    (extend :
+      D.weight * ∑ j ∈ D.nonsmooth, Grimm.Smooth.upper (D.recAt j) ≤
+        D.first + D.pairs - D.triples - D.isolated + C * ↑s.card / 2)
+    (first : D.first ≤ (q.first + 800) * Grimm.Smooth.H x) (pairs : D.pairs ≤ (q.pairs + 800) * Grimm.Smooth.H x)
+    (triples : (q.aaa + q.aab + q.abb + q.cross - 800) * Grimm.Smooth.H x ≤ D.triples)
+    (isolated : (q.stars - 800) * Grimm.Smooth.H x ≤ D.isolated) : Grimm.Smooth.CountBounds x q C s D
+PASS all 32 local theorem declarations have only standard dependencies.
+The main deductions are conditional. Read their hypotheses.

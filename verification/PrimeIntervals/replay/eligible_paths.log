@@ -1,0 +1,4 @@
+0 tests 254 eligible 183 reused edges 473 max n 2
+1 tests 231 eligible 163 reused edges 473 max n 2
+2 tests 321 eligible 219 reused edges 496 max n 2
+All finite path, Gram, weight and exponent checks passed.

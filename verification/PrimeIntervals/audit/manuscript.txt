@@ -1,0 +1,2 @@
+PASS 27 recorded comparison margins and two corrected formulas in the prime-representatives article
+This test verifies transcription and finite arithmetic only.

@@ -1,0 +1,2 @@
+PASS clipped_smooth_check.py 8e41941e957763597299838eef45b061301de598cec803dd7b5fbc66cc23d083
+PASS isolated_stars_check.py 83484511f1c20dabd436646998b30d0449c46771591ae7ac106bcbcdebdc4176

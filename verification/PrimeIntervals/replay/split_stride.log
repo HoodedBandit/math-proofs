@@ -1,0 +1,20 @@
+Diameter exponent 92199/25000 lengths and preliminary comparisons checked.
+Gap for tau < .52 x                    >= 0.05809147
+Gap for tau < .315 x                   >= 0.00051466
+Gap for v > .15                        >= 0.00910625
+Gap for x > .23                        >= 0.00221073
+Gap for x < .43                        >= 0.00792982
+Gap for g < .05                        >= 0.00136266
+Gap for u-z > .195                     >= 0.00058133
+Gap for 2e+z < u                       >= 0.18188856
+Gap for restoring paths                >= 0.00571507
+Gap for point diagonal                 >= 0.56571507
+Gap for equal prime and character      >= 0.20760507
+Gap for equal prime only               >= 0.27685264
+Mixed moments, weights 1/2 1/22 adjacency 5/11 maximum length 2809/1000
+Gap for mixed diagonal                 >= 0.00025832
+Gap for Young long term                >= 0.00091556
+Gap for conditional gain(1)            >= 0.01533296
+Gap for conditional gain(3)            >= 0.09740635
+Gap for three amplifiers               >= 0.01708685
+All certificate weights and linear comparisons checked over the rationals.
