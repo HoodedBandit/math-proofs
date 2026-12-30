@@ -15,6 +15,8 @@ This collection pairs four papers with their Lean 4 projects. Two papers prove f
 | [Distinct prime divisors in intervals of logarithmic length](papers/Distinct-Prime-Representatives-Watermarked.pdf) · 31 pp. | [PrimeIntervals](verification/PrimeIntervals) | Finite Hall reduction and a conditional deduction of the proposed length $(\log X)^{3.68812}$. |
 | [Positive density of even smooth numbers in short intervals](papers/Even-Smooth-Numbers-Watermarked.pdf) · 19 pp. | [SmoothIntervals](verification/SmoothIntervals) | Finite inequalities and a conditional density result for even $x^{0.399479}$-smooth integers in $(x,x+x^{0.399480}]$. |
 
+**Lean supplement.** [Integral and counting bounds](verification/AnalyticBounds) proves the main integral in equation (7) of the even smooth numbers paper is at least 0.021159899. It also verifies the list-size restrictions and the rounding estimate for small moduli. The other seven integral bounds and the full distribution argument remain open in Lean.
+
 [Browse all theorem declarations](verification/THEOREMS.md) · [File checksums](SHA256SUMS)
 
 ## Where to begin a review
@@ -25,7 +27,7 @@ This collection pairs four papers with their Lean 4 projects. Two papers prove f
 
 **Prime representatives.** [Extraction and conditional_matching](verification/PrimeIntervals/PrimeIntervals/Chain.lean#L154) isolate the step from arbitrarily large matching failures to estimates on limiting parameters. Establishing `Extraction` remains an open formal obligation.
 
-**Even smooth integers.** [conditional_density](verification/SmoothIntervals/SmoothIntervals/Smooth.lean#L76) uses `Enclosed q`, `0 < C` and `Distribution q C`. The integral enclosures and distribution estimates for the actual counts still need formal proofs. The [prime-gap consequence](verification/SmoothIntervals/SmoothIntervals/Consequences.lean#L31) also assumes Grimm’s conjecture.
+**Even smooth integers.** [conditional_density](verification/SmoothIntervals/SmoothIntervals/Smooth.lean#L76) uses `Enclosed q`, `0 < C` and `Distribution q C`. The remaining integral enclosures and the distribution estimates for the actual counts still need formal proofs. The [prime-gap consequence](verification/SmoothIntervals/SmoothIntervals/Consequences.lean#L31) also assumes Grimm’s conjecture.
 
 ## Reproduce the checks
 
@@ -43,7 +45,7 @@ For a fresh Lean audit, use Bash on Linux, macOS or WSL with Git, Python 3.10+ a
 bash scripts/verify-lean.sh
 ```
 
-The script shares one Mathlib installation across four separate builds. Each project also has its own build instructions. Each audit compiles the modules in a clean temporary directory, treats warnings as errors and checks the axioms reported for each theorem. The permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. The saved logs in each project's `audit/kernel.txt` record the original runs. A successful audit leaves the hypotheses in each theorem statement intact.
+The script shares one Mathlib installation across five separate builds. Each project also has its own build instructions. Each audit compiles the modules in a clean temporary directory, treats warnings as errors and checks the axioms reported for each theorem. The permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. The saved logs in each project's `audit/kernel.txt` record the original runs. A successful audit leaves the hypotheses in each theorem statement intact.
 
 ## Attribution and review
 

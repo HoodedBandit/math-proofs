@@ -1,0 +1,95 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS AnalyticBounds/Harmonic
+PASS AnalyticBounds/Cells
+PASS AnalyticBounds/Sigma
+PASS AnalyticBounds/Primitive
+PASS AnalyticBounds/Evaluation
+PASS AnalyticBounds/Semiprimes
+PASS AnalyticBounds/Gain
+PASS AnalyticBounds/Cumulative
+PASS AnalyticBounds/Lower
+PASS AnalyticBounds/Triangle
+PASS AnalyticBounds/Triples
+PASS AnalyticBounds/MainTerm
+PASS AnalyticBounds/Multiples
+PASS AnalyticBounds/Divisors
+PASS AnalyticBounds
+'SmoothQuadrature.harmonic_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.odd_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.ratio_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.harmonic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.prime_mass_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.prime_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.prime_gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.prime_gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.up_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.harmonic_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.grid_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.grid_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.small_prime_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.harmonic_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.index_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.term_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.antideriv_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cubic_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cubic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_two_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_low_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_mid_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_high_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.weighted_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.weighted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.weighted_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.semiprime_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.moment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.moment_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.moment_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.semiprime_gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.combined_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.trunc_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.power_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.lower_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.lower_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.log_endpoint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cumulative_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cumulative_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.mass_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.fraction_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.floor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.floor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.closed_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.swap_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.triple_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.triple_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.triple_gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.main_gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.main_table_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.in_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.count_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.discrepancy_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.weighted_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.small_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.negligible_small_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.exponent_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.joint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.list_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.interval_list_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmoothQuadrature.main_table_entry : 21158410 ≤ 10 ^ 9 * SmoothQuadrature.mainGain
+def SmoothQuadrature.mainGain : ℝ :=
+SmoothQuadrature.primeGain + SmoothQuadrature.semiprimeGain + SmoothQuadrature.tripleGain
+PASS all 75 local theorem declarations have only standard dependencies.

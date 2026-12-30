@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECTS = {"OffsetBounds": 59, "PairSieve": 36, "PrimeIntervals": 52, "SmoothIntervals": 32}
+PROJECTS = {"OffsetBounds": 59, "PairSieve": 36, "PrimeIntervals": 52, "SmoothIntervals": 32, "AnalyticBounds": 75}
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -25,7 +25,7 @@ def check_files():
         require(name not in seen and path.is_file(), f"missing or repeated file {name}")
         require(sha256(path.read_bytes()).hexdigest() == digest, f"hash mismatch for {name}")
         seen.add(name)
-    require(len([p for p in seen if p.endswith(".lean")]) == 44, "Lean file count")
+    require(len([p for p in seen if p.endswith(".lean")]) == 60, "Lean file count")
     require(len([p for p in seen if p.endswith(".pdf")]) == 4, "PDF count")
     print(f"PASS  {len(seen)} release files match SHA256SUMS", flush=True)
 
@@ -60,8 +60,8 @@ def main():
     names = set()
     for project, size in PROJECTS.items():
         names.update(check_audit(project, size))
-    require(len(names) == 174, "distinct theorem count")
-    print("PASS  174 distinct names across the four archived audits", flush=True)
+    require(len(names) == 249, "distinct theorem count")
+    print("PASS  249 distinct names across the five archived audits", flush=True)
     for project, checks in [
         ("PairSieve", ["check_manuscript.py"]),
         ("PrimeIntervals", ["check_manuscript.py", "replay.py"]),
