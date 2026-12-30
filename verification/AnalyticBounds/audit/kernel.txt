@@ -13,7 +13,78 @@ PASS AnalyticBounds/Triples
 PASS AnalyticBounds/MainTerm
 PASS AnalyticBounds/Multiples
 PASS AnalyticBounds/Divisors
+PASS AnalyticBounds/Upper
+PASS AnalyticBounds/TripleMass
+PASS PrimeIntervals/Hall
+PASS PrimeIntervals/Two
+PASS AnalyticBounds/Heights
+PASS AnalyticBounds/Sampling
+PASS SmoothIntervals/Hall
+PASS SmoothIntervals/Stars
+PASS SmoothIntervals/Margins
+PASS SmoothIntervals/Density
+PASS SmoothIntervals/Smooth
+PASS AnalyticBounds/Records
+PASS AnalyticBounds/Charging
+PASS AnalyticBounds/Sieve
+PASS AnalyticBounds/Weights
+PASS AnalyticBounds/SieveError
+PASS AnalyticBounds/Fourier
+PASS AnalyticBounds/Additive
+PASS AnalyticBounds/Fractions
+PASS AnalyticBounds/Gauss
+PASS AnalyticBounds/CharacterSieve
+PASS AnalyticBounds/NearPairs
+PASS AnalyticBounds/Differences
+PASS AnalyticBounds/Denominators
 PASS AnalyticBounds
+'PrimeBounds.split_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.light_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.obstruction_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.ratio_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.selected_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.log_interval_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.point_vs_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.disjoint_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.sum_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.separated_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.wave_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.wave_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.wave_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.wave_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.trig_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.trig_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.coefficient_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.derivative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.variation_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.total_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.additive_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.reduced_eq' depends on axioms: [propext]
+'PrimeBounds.fraction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.fraction_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.scaled_reduced' depends on axioms: [propext]
+'PrimeBounds.scaled_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.progression_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.conj_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.conj_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.gauss_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.dual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.conj_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.character_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.char_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.twisted_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.primitive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.wave_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.phase_mod' depends on axioms: [propext, Quot.sound]
+'PrimeBounds.additive_on_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.residue_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.modulus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.character_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.primitive_of_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeBounds.residue_class_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothQuadrature.harmonic_log' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothQuadrature.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothQuadrature.odd_error' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -89,7 +160,54 @@ PASS AnalyticBounds
 'SmoothCounting.joint_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothCounting.list_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SmoothCounting.interval_list_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.upper_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.upper_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.endpoint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cumulative_ceiling_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.cumulative_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.sigma_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.mass_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.triple_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothQuadrature.composite_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.star_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.unique_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.no_other_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.actual_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.listed_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.charged_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.fixed_cofactor' does not depend on any axioms
+'SmoothCounting.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothCounting.oriented_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.partial_sum_pos_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.group_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.sieve_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.dyadic_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.mass_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.binomial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.factorial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.euler_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.alt_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.harmonic_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.compare_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSieve.harmonic_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.interval_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.weighted_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.clear_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.distinct_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.approximate_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.clear_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.denominator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.valuation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.le_max_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSpacing.denominator_products' depends on axioms: [propext, Classical.choice, Quot.sound]
 SmoothQuadrature.main_table_entry : 21158410 ≤ 10 ^ 9 * SmoothQuadrature.mainGain
 def SmoothQuadrature.mainGain : ℝ :=
 SmoothQuadrature.primeGain + SmoothQuadrature.semiprimeGain + SmoothQuadrature.tripleGain
-PASS all 75 local theorem declarations have only standard dependencies.
+PASS all 169 local theorem declarations have only standard dependencies.

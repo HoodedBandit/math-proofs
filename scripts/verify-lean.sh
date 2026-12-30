@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the five independent audits with one Mathlib download.
+# Run the five audits with one Mathlib download.
 set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$root/verification/OffsetBounds"

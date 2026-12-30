@@ -15,7 +15,7 @@ This collection pairs four papers with their Lean 4 projects. Two papers prove f
 | [Distinct prime divisors in intervals of logarithmic length](papers/Distinct-Prime-Representatives-Watermarked.pdf) · 31 pp. | [PrimeIntervals](verification/PrimeIntervals) | Finite Hall reduction and a conditional deduction of the proposed length $(\log X)^{3.68812}$. |
 | [Positive density of even smooth numbers in short intervals](papers/Even-Smooth-Numbers-Watermarked.pdf) · 19 pp. | [SmoothIntervals](verification/SmoothIntervals) | Finite inequalities and a conditional density result for even $x^{0.399479}$-smooth integers in $(x,x+x^{0.399480}]$. |
 
-**Lean supplement.** [Integral and counting bounds](verification/AnalyticBounds) proves the main integral in equation (7) of the even smooth numbers paper is at least 0.021159899. It also verifies the list-size restrictions and the rounding estimate for small moduli. The other seven integral bounds and the full distribution argument remain open in Lean.
+**Lean supplement.** [Integral and counting bounds](verification/AnalyticBounds) proves the main integral in equation (7) of the even smooth numbers paper is at least 0.021159899. The supplement also proves the local divisor charging bound, finite sieve inequalities, a rounding estimate for small moduli, the residue class large sieve of §12 of the prime representatives paper, and bounds on minimal matching failures. The other seven integral bounds and the full distribution argument remain open in Lean.
 
 [Browse all theorem declarations](verification/THEOREMS.md) · [File checksums](SHA256SUMS)
 
